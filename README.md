@@ -115,6 +115,7 @@ The scope of this list is:
 - [ChatGPT prompts for bug bounty and pen-testing](https://github.com/TakSec/chatgpt-prompts-bug-bounty)
 - [ChatGPT Prompts For Devops Mastery](https://github.com/schoolofdevops/chatgpt-prompts-devopsmastery)
 - [ChatGPT Architecture Coach](https://github.com/mikaelvesavuori/chatgpt-architecture-coach)
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 
 ## ChatGPT Prompting - Specific Approaches
